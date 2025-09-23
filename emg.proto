@@ -6,7 +6,8 @@ enum Task {
     UNDEFINED_TASK = 0;
     CALIBRATE = 1;
     IDLE = 2;
-    ABORT = 3;
+    EXPORT = 3;
+    ABORT = 4;
 }
 
 message TaskData {}
